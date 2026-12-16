@@ -1,0 +1,15 @@
+model.joblib
+metrics.json
+wandb/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+.ipynb_checkpoints/
